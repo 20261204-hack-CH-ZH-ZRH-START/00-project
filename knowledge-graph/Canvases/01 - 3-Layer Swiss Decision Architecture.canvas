@@ -1,0 +1,208 @@
+{
+  "nodes": [
+    {
+      "id": "grp-in",
+      "type": "group",
+      "x": -1100,
+      "y": -420,
+      "width": 520,
+      "height": 840,
+      "color": "6",
+      "label": "Inputs (Zero PII Stored · Ephemeral RAM)"
+    },
+    {
+      "id": "grp-layers",
+      "type": "group",
+      "x": -480,
+      "y": -420,
+      "width": 620,
+      "height": 840,
+      "color": "5",
+      "label": "Deterministic 3-Layer Swiss Rule Engine (<5ms · Zero LLM)"
+    },
+    {
+      "id": "grp-out",
+      "type": "group",
+      "x": 240,
+      "y": -420,
+      "width": 640,
+      "height": 840,
+      "color": "4",
+      "label": "3-Layer Progressive UI (<30s Counter Cockpit)"
+    },
+    {
+      "id": "n-qbar",
+      "type": "text",
+      "x": -1060,
+      "y": -360,
+      "width": 440,
+      "height": 220,
+      "color": "6",
+      "text": "### Glass-Box Counter Question Bar (<0.8s)\n- Free-text pharmacist query (`DE / FR / IT / EN`)\n- `gemini-3.5-flash-lite` (`MINIMAL`) / `gemini-4-hydrogen` (`LOW`) cascade + `<2ms` offline regex extracts **editable Fact Chips ONLY**\n- Never generates medical/legal answers!\n- Two Cantons: **Pharmacy Canton** + **Exposure Canton**"
+    },
+    {
+      "id": "n-vision",
+      "type": "file",
+      "file": "07 - Architecture & Build Plan/Vision AI Validation Sandwich Pipeline (Dec 2026).md",
+      "x": -1060,
+      "y": -100,
+      "width": 440,
+      "height": 260,
+      "color": "6"
+    },
+    {
+      "id": "n-chvacd",
+      "type": "file",
+      "file": "07 - Architecture & Build Plan/CH VACD Brand Dictionary & Neutrality Linter.md",
+      "x": -1060,
+      "y": 190,
+      "width": 440,
+      "height": 190,
+      "color": "2"
+    },
+    {
+      "id": "n-l1",
+      "type": "text",
+      "x": -440,
+      "y": -360,
+      "width": 540,
+      "height": 170,
+      "color": "5",
+      "text": "### Layer 1: Clinical Rules (BAG / EKIF 2026 + RSV Bulletin)\n- All 8 mandatory vaccines (`05.12.2026` reference date)\n- Age-at-last-shot dTpa · 10y Swiss FSME · 3-tier RSV · PCV20/21 matrix · Men ACWY/B <20 · Same-day Co-Admin"
+    },
+    {
+      "id": "n-l2",
+      "type": "text",
+      "x": -440,
+      "y": -160,
+      "width": 540,
+      "height": 170,
+      "color": "5",
+      "text": "### Layer 2: 26 Cantons Typed Matrix (208 Rules)\n- `Allowed` (171) · `Follow-up only` (5) · `Not in list` (32)\n- `NE` cantonal-over-pharmaSuisse conflict · `FR/VD` no-IPV · `GR|HZ` immunocompetent · `AG|COVID` SmPC age · 58 `pharmaSuisse-only` provenance badges"
+    },
+    {
+      "id": "n-l3",
+      "type": "text",
+      "x": -440,
+      "y": 40,
+      "width": 540,
+      "height": 170,
+      "color": "5",
+      "text": "### Layer 3: Federal OKP & Art. 4a Abs. 1bis (01.01.2027)\n- Franchise-exempt since `01.01.2026` (**10% Selbstbehalt remains**)\n- All 7 mandatory doctor-order exceptions + wound-tetanus carve-out\n- `05.12.2026 ↔ 01.01.2027` instant Policy Time-Travel Toggle"
+    },
+    {
+      "id": "n-k3",
+      "type": "file",
+      "file": "07 - Architecture & Build Plan/Deterministic Kleene-K3 Rule Engine Spec.md",
+      "x": -440,
+      "y": 230,
+      "width": 540,
+      "height": 160,
+      "color": "3"
+    },
+    {
+      "id": "n-ui",
+      "type": "file",
+      "file": "07 - Architecture & Build Plan/Counter UI, Fact-Flip Diff & Patient Explainer UX.md",
+      "x": 280,
+      "y": -360,
+      "width": 560,
+      "height": 230,
+      "color": "4"
+    },
+    {
+      "id": "n-pdf",
+      "type": "text",
+      "x": 280,
+      "y": -100,
+      "width": 560,
+      "height": 180,
+      "color": "3",
+      "text": "### Yellow-Highlighted Frozen PDF Proof (<50ms)\n- Pre-indexed `D01–D05` (`31` WebP pages + `34` full-line `[0..1]` highlight boxes, `0` fallbacks)\n- Exact document title, version, date, SHA-256 & approved `L01–L04` links\n- Guaranteed **`DE ≡ FR ≡ IT ≡ EN`** parity from language-neutral enums"
+    },
+    {
+      "id": "n-audit",
+      "type": "text",
+      "x": 280,
+      "y": 110,
+      "width": 560,
+      "height": 270,
+      "color": "4",
+      "text": "### Part A Patient Card + `<200ms` Live Stage Audit\n- **Easy-Read Patient Card:** Protects-against + side-effects + 3-Tier Cost Clarity + A4 Print + **Multi-QR `.ics` Reminders** + **Zero-PII GP Handoff Slip**\n- **Runtime Brand Linter:** `0 / 235+ CH-VACD` brand leaks across all 4 locales\n- **1-Click Stage Audit:** verifies all **208 cantonal rules + 15 PDF traps + B1–B5 + DE≡FR≡IT≡EN parity + 0B stored** live on stage!"
+    }
+  ],
+  "edges": [
+    {
+      "id": "a1",
+      "fromNode": "n-qbar",
+      "fromSide": "right",
+      "toNode": "n-l1",
+      "toSide": "left",
+      "label": "Editable Fact Chips"
+    },
+    {
+      "id": "a2",
+      "fromNode": "n-vision",
+      "fromSide": "bottom",
+      "toNode": "n-chvacd",
+      "toSide": "top",
+      "label": "Raw rows + box_2d"
+    },
+    {
+      "id": "a3",
+      "fromNode": "n-chvacd",
+      "fromSide": "right",
+      "toNode": "n-k3",
+      "toSide": "left",
+      "label": "HITL-confirmed doses"
+    },
+    {
+      "id": "a4",
+      "fromNode": "n-l1",
+      "fromSide": "bottom",
+      "toNode": "n-l2",
+      "toSide": "top"
+    },
+    {
+      "id": "a5",
+      "fromNode": "n-l2",
+      "fromSide": "bottom",
+      "toNode": "n-l3",
+      "toSide": "top"
+    },
+    {
+      "id": "a6",
+      "fromNode": "n-l3",
+      "fromSide": "bottom",
+      "toNode": "n-k3",
+      "toSide": "top"
+    },
+    {
+      "id": "a7",
+      "fromNode": "n-k3",
+      "fromSide": "right",
+      "toNode": "n-ui",
+      "toSide": "left",
+      "color": "4",
+      "label": "Verdicts + Delta Diff + Proof Tree"
+    },
+    {
+      "id": "a8",
+      "fromNode": "n-k3",
+      "fromSide": "right",
+      "toNode": "n-pdf",
+      "toSide": "left",
+      "color": "3",
+      "label": "Citation IDs"
+    },
+    {
+      "id": "a9",
+      "fromNode": "n-k3",
+      "fromSide": "right",
+      "toNode": "n-audit",
+      "toSide": "left",
+      "color": "4",
+      "label": "Neutral Enums + 0 Brand Leaks"
+    }
+  ]
+}

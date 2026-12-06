@@ -1,0 +1,52 @@
+filters:
+  and:
+    - 'type == "trap"'
+
+properties:
+  trap_id:
+    displayName: "ID"
+  trap_category:
+    displayName: "Category"
+  severity:
+    displayName: "Severity"
+  vaccines_affected:
+    displayName: "Vaccines"
+  source_docs:
+    displayName: "Sources"
+  engine_status:
+    displayName: "Engine Status"
+
+views:
+  - type: table
+    name: "All Jury Killer Traps"
+    order:
+      - trap_id
+      - file.name
+      - severity
+      - trap_category
+      - vaccines_affected
+      - source_docs
+      - engine_status
+
+  - type: table
+    name: "Critical Traps Only"
+    filters:
+      and:
+        - 'severity == "Critical"'
+    order:
+      - trap_id
+      - file.name
+      - trap_category
+      - vaccines_affected
+      - source_docs
+
+  - type: cards
+    name: "Grouped by Category"
+    groupBy:
+      property: note.trap_category
+      direction: ASC
+    order:
+      - trap_id
+      - file.name
+      - severity
+      - vaccines_affected

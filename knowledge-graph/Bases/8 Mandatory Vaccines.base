@@ -1,0 +1,59 @@
+filters:
+  and:
+    - type == "vaccine"
+properties:
+  vaccine_id:
+    displayName: ID
+  mandatory:
+    displayName: Mandatory (8)
+  vaccine_type:
+    displayName: Type
+  cantons_allowed:
+    displayName: Allowed
+  cantons_followup:
+    displayName: Follow-Up
+  cantons_blocked:
+    displayName: Doctor Only
+  okp_2027_autonomous:
+    displayName: 2027 OKP Autonomous
+  okp_has_gap:
+    displayName: OKP Gap?
+  schedule_summary:
+    displayName: Schedule
+  klv_article:
+    displayName: KLV Basis
+views:
+  - type: table
+    name: 8 Mandatory Vaccines Overview
+    filters:
+      and:
+        - mandatory == true
+    order:
+      - file.name
+      - cantons_allowed
+      - cantons_followup
+      - cantons_blocked
+      - okp_2027_autonomous
+      - okp_has_gap
+      - schedule_summary
+      - klv_article
+  - type: table
+    name: OKP Reimbursement Gaps
+    filters:
+      and:
+        - mandatory == true
+        - okp_has_gap == true
+    order:
+      - file.name
+      - okp_2027_autonomous
+      - cantons_allowed
+      - cantons_blocked
+      - klv_article
+  - type: cards
+    name: All Vaccines Gallery
+    order:
+      - file.name
+      - mandatory
+      - schedule_summary
+      - okp_2027_autonomous
+      - cantons_allowed

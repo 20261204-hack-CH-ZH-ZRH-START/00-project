@@ -1,0 +1,262 @@
+{
+  "nodes": [
+    {
+      "id": "g-b1",
+      "type": "group",
+      "x": -1460,
+      "y": -700,
+      "width": 1420,
+      "height": 420,
+      "color": "5",
+      "label": "B1 — Laura Meier (34f, ZH, DE) · FSME Overdue + Roman II/11 + Kerning (All 3 Spreads)"
+    },
+    {
+      "id": "g-b2",
+      "type": "group",
+      "x": -1200,
+      "y": -220,
+      "width": 1160,
+      "height": 420,
+      "color": "1",
+      "label": "B2 — Pierre-Alain Rochat (67m, NE, FR) · Misfiled COVID + Shingrix D2 in 10d + NE Conflict!"
+    },
+    {
+      "id": "g-b3",
+      "type": "group",
+      "x": -1460,
+      "y": 260,
+      "width": 1420,
+      "height": 420,
+      "color": "3",
+      "label": "B3 — Margrit Zbinden-Gerber (78f, BE, DE) · PPV23 Trap + RSV Self-Pay + Penicillin? (All 3 Spreads)"
+    },
+    {
+      "id": "g-b4",
+      "type": "group",
+      "x": 60,
+      "y": -700,
+      "width": 1160,
+      "height": 420,
+      "color": "2",
+      "label": "B4 — Daniel Furrer (45m, VS, DE) · Gaussian Blur Smudge (Dukor.. 2x) + FSME 2/3 Catch-Up"
+    },
+    {
+      "id": "g-b5",
+      "type": "group",
+      "x": 60,
+      "y": -220,
+      "width": 1160,
+      "height": 420,
+      "color": "6",
+      "label": "B5 — Léa Morand (19f, VD, FR) · Infanrix hexa HBV Trap + MenB D2 Blocked in VD!"
+    },
+    {
+      "id": "g-b6",
+      "type": "group",
+      "x": 60,
+      "y": 260,
+      "width": 1160,
+      "height": 420,
+      "color": "4",
+      "label": "Unseen Jury Booklet B6 — Predictions & OCR Hardening"
+    },
+    {
+      "id": "b1-note",
+      "type": "file",
+      "file": "05 - Vaccination Booklets/Booklet B1 - Laura Meier (ZH, DE).md",
+      "x": -1430,
+      "y": -640,
+      "width": 440,
+      "height": 320,
+      "color": "5"
+    },
+    {
+      "id": "b1-img0",
+      "type": "file",
+      "file": "Attachments/Booklets/B1_Meier_p1-2.jpg",
+      "x": -970,
+      "y": -640,
+      "width": 270,
+      "height": 320
+    },
+    {
+      "id": "b1-img1",
+      "type": "file",
+      "file": "Attachments/Booklets/B1_Meier_p3-4.jpg",
+      "x": -680,
+      "y": -640,
+      "width": 290,
+      "height": 320
+    },
+    {
+      "id": "b1-img2",
+      "type": "file",
+      "file": "Attachments/Booklets/B1_Meier_p5-6.jpg",
+      "x": -370,
+      "y": -640,
+      "width": 300,
+      "height": 320
+    },
+    {
+      "id": "b2-note",
+      "type": "file",
+      "file": "05 - Vaccination Booklets/Booklet B2 - Pierre-Alain Rochat (NE, FR).md",
+      "x": -1160,
+      "y": -160,
+      "width": 440,
+      "height": 320,
+      "color": "1"
+    },
+    {
+      "id": "b2-img1",
+      "type": "file",
+      "file": "Attachments/Booklets/B2_Rochat_p1-2.jpg",
+      "x": -690,
+      "y": -160,
+      "width": 300,
+      "height": 320
+    },
+    {
+      "id": "b2-img2",
+      "type": "file",
+      "file": "Attachments/Booklets/B2_Rochat_p3-4.jpg",
+      "x": -370,
+      "y": -160,
+      "width": 300,
+      "height": 320
+    },
+    {
+      "id": "b3-note",
+      "type": "file",
+      "file": "05 - Vaccination Booklets/Booklet B3 - Margrit Zbinden-Gerber (BE, DE).md",
+      "x": -1430,
+      "y": 320,
+      "width": 440,
+      "height": 320,
+      "color": "3"
+    },
+    {
+      "id": "b3-img0",
+      "type": "file",
+      "file": "Attachments/Booklets/B3_Zbinden_p1-2.jpg",
+      "x": -970,
+      "y": 320,
+      "width": 270,
+      "height": 320
+    },
+    {
+      "id": "b3-img1",
+      "type": "file",
+      "file": "Attachments/Booklets/B3_Zbinden_p3-4.jpg",
+      "x": -680,
+      "y": 320,
+      "width": 290,
+      "height": 320
+    },
+    {
+      "id": "b3-img2",
+      "type": "file",
+      "file": "Attachments/Booklets/B3_Zbinden_p5-6.jpg",
+      "x": -370,
+      "y": 320,
+      "width": 300,
+      "height": 320
+    },
+    {
+      "id": "b4-note",
+      "type": "file",
+      "file": "05 - Vaccination Booklets/Booklet B4 - Daniel Furrer (VS, DE).md",
+      "x": 100,
+      "y": -640,
+      "width": 440,
+      "height": 320,
+      "color": "2"
+    },
+    {
+      "id": "b4-img1",
+      "type": "file",
+      "file": "Attachments/Booklets/B4_Furrer_p1-2.jpg",
+      "x": 570,
+      "y": -640,
+      "width": 300,
+      "height": 320
+    },
+    {
+      "id": "b4-img2",
+      "type": "file",
+      "file": "Attachments/Booklets/B4_Furrer_p3-4.jpg",
+      "x": 890,
+      "y": -640,
+      "width": 300,
+      "height": 320
+    },
+    {
+      "id": "b5-note",
+      "type": "file",
+      "file": "05 - Vaccination Booklets/Booklet B5 - Léa Morand (VD, FR).md",
+      "x": 100,
+      "y": -160,
+      "width": 440,
+      "height": 320,
+      "color": "6"
+    },
+    {
+      "id": "b5-img1",
+      "type": "file",
+      "file": "Attachments/Booklets/B5_Morand_p1-2.jpg",
+      "x": 570,
+      "y": -160,
+      "width": 300,
+      "height": 320
+    },
+    {
+      "id": "b5-img2",
+      "type": "file",
+      "file": "Attachments/Booklets/B5_Morand_p3-4.jpg",
+      "x": 890,
+      "y": -160,
+      "width": 300,
+      "height": 320
+    },
+    {
+      "id": "b6-note",
+      "type": "file",
+      "file": "05 - Vaccination Booklets/Unseen Booklet B6 - Predictions & Hardening.md",
+      "x": 100,
+      "y": 320,
+      "width": 540,
+      "height": 320,
+      "color": "4"
+    },
+    {
+      "id": "b6-ocr",
+      "type": "file",
+      "file": "04 - Jury Traps & Edge Cases/Booklet OCR & Visual Traps.md",
+      "x": 670,
+      "y": 320,
+      "width": 520,
+      "height": 320,
+      "color": "1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "eb1",
+      "fromNode": "b4-img2",
+      "fromSide": "bottom",
+      "toNode": "b6-ocr",
+      "toSide": "top",
+      "color": "1",
+      "label": "Gaussian blur trap"
+    },
+    {
+      "id": "eb2",
+      "fromNode": "b6-ocr",
+      "fromSide": "left",
+      "toNode": "b6-note",
+      "toSide": "right",
+      "color": "4",
+      "label": "Hardens B6 pipeline"
+    }
+  ]
+}

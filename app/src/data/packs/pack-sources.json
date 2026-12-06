@@ -1,0 +1,125 @@
+{
+  "packVersion": "2026-12-02-frozen",
+  "freezeDate": "2026-12-02",
+  "referenceEvaluationDate": "2026-12-05",
+  "federalReformEffectiveDate": "2027-01-01",
+  "metadataSha256": "b6aba3f0976fd8eb1b95fd3fad947e1a0ab9be024cb34552fe19cbee4c5c3673",
+  "documents": [
+    {
+      "id": "D01",
+      "fileName": "BAG_Schweizerischer_Impfplan_2026_DE.pdf",
+      "title": "Schweizerischer Impfplan 2026",
+      "publisher": "BAG / EKIF",
+      "docType": "Official recommendation (PDF, 50 p.)",
+      "language": "DE",
+      "versionDate": "Stand Februar 2026",
+      "usage": "Reference for every recommendation: who should get which vaccine, when, how many doses, boosters, catch-up rules.",
+      "sourceUrl": "https://www.bag.admin.ch/dam/de/sd-web/Oj0BSN-w-Ggs/Schweizerischer%20Impfplan_2026_DE_Web_final%20(3).pdf",
+      "retrievedOn": "02.12.2026",
+      "sha256": "2b1612b9f2f6e5b9b44fe216869ecec4ce032b9da475c28f6ddba4326698287a"
+    },
+    {
+      "id": "D02",
+      "fileName": "BAG_KLV_Art12a_Referenzdokument_Impfungen_2027-01-01.pdf",
+      "title": "Referenzdokument Prophylaktische Impfungen (KLV Art. 12a)",
+      "publisher": "BAG",
+      "docType": "Legal reference document (PDF, 21 p.)",
+      "language": "DE",
+      "versionDate": "Version of 01.01.2027 (replaces version of 01.07.2026)",
+      "usage": "Which vaccinations are covered by basic insurance (OKP) from 1 January 2027, including vaccinations in pharmacies, and when a medical order is needed.",
+      "sourceUrl": "https://www.bag.admin.ch/dam/de/sd-web/i47oc0NkmKhD/KLV_Art.%2012a_Referenzdokument%20Prophylaktische%20Impfungen%20vom%201.%20Januar%202027.pdf",
+      "retrievedOn": "02.12.2026",
+      "sha256": "0f7bf2abd18ece46c7223a175a18ea7d490300a46993e1407e288628d1641b5b"
+    },
+    {
+      "id": "D03",
+      "fileName": "BAG_Kommentar_KLV_Aenderungen_2026-07-01_2027-01-01.pdf",
+      "title": "Kommentar zu den Änderungen der KLV vom 9. Juni 2026 per 1. Juli 2026 und 1. Januar 2027 (AS 2026 336)",
+      "publisher": "BAG",
+      "docType": "Explanatory commentary (PDF, 7 p.)",
+      "language": "DE",
+      "versionDate": "Amendment of 09.06.2026, published 24.06.2026",
+      "usage": "Explains the reform: pharmacists vaccinating people 16+ at OKP cost, co-payment, exceptions that still need a medical order.",
+      "sourceUrl": "https://www.bag.admin.ch/dam/it/sd-web/hB7uwEMylr2J/Kommentar%20zu%20den%20%C3%84nderungen%20der%20KLV%20per%201.7.2026%20und%201.1.2027.pdf",
+      "retrievedOn": "02.12.2026",
+      "sha256": "dbaf7bbdcf25c529e7d1582bc6161b2b02587765ec93aea8933ef8eef7b35689"
+    },
+    {
+      "id": "D04",
+      "fileName": "pharmaSuisse_Erlaubte_Impfungen_Apotheke_Kantone_2026-11-11.pdf",
+      "title": "Erlaubte Impfungen in der Apotheke nach Kantonen",
+      "publisher": "pharmaSuisse",
+      "docType": "Industry overview (PDF, 1 p.)",
+      "language": "DE",
+      "versionDate": "Stand 11.11.2026",
+      "usage": "Overview of which vaccines pharmacies may give in each canton. Second source for the cantonal table.",
+      "sourceUrl": "https://pharmasuisse.org/system/files/media/documents/2026-11/261111_Erlaubte%20Impfungen%20in%20der%20Apotheke%20nach%20Kantonen.pdf",
+      "retrievedOn": "02.12.2026",
+      "sha256": "7e9f8b65f5fe6223457344f0a9c82de94da3a093f3bd2e6895fccda242a4eeb6"
+    },
+    {
+      "id": "D05",
+      "fileName": "BAG_Bulletin_2026_RSV_Impfempfehlung.pdf",
+      "title": "Empfehlungen zur Impfung und Immunisierung gegen das Respiratorische Synzytial-Virus (RSV), Update 2026 (BAG Bulletin 2026, 1, 36–88)",
+      "publisher": "BAG / EKIF",
+      "docType": "Official bulletin (web page saved as PDF, 12 p.)",
+      "language": "DE",
+      "versionDate": "Published 29.09.2026",
+      "usage": "RSV recommendation for older adults and risk groups, and reimbursement status (not reimbursed for non-pregnant persons for now).",
+      "sourceUrl": "https://www.bag.admin.ch/de/bag-bulletin-2026-1-36",
+      "retrievedOn": "02.12.2026",
+      "sha256": "86bf229de63b81c0b2baff89c00bedb246842d458f8b3e846e8e4b46b348149b"
+    },
+    {
+      "id": "T01",
+      "fileName": "02_Cantonal_table.xlsx",
+      "title": "Cantonal table: vaccinations allowed in pharmacies (8 vaccines × 26 cantons)",
+      "publisher": "START Global, based on cantonal law and pharmaSuisse",
+      "docType": "Data table (Excel)",
+      "language": "EN",
+      "versionDate": "Freeze date 02.12.2026",
+      "usage": "Which of the 8 case vaccines a pharmacy may give in each canton, minimum age, conditions, source per row. Cantonal text prevails over pharmaSuisse.",
+      "sourceUrl": "Cantonal sources listed per row in sheet 'Rules'",
+      "retrievedOn": "02.12.2026",
+      "sha256": "5a4e61943237ce543630a607a73a504b04f8eba51c12b78ed183eafb378f126f"
+    }
+  ],
+  "externalLinks": [
+    {
+      "id": "L01",
+      "title": "Infovac – Swiss vaccination information",
+      "publisher": "Infovac (Univ. Geneva)",
+      "language": "DE/FR/IT",
+      "usage": "Plain-language vaccine information for the patient explainer (Part A).",
+      "url": "https://www.infovac.ch",
+      "retrievedOn": "02.12.2026"
+    },
+    {
+      "id": "L02",
+      "title": "Swissmedicinfo – product information",
+      "publisher": "Swissmedic / HCI",
+      "language": "DE/FR/IT",
+      "usage": "Official product information (SmPC, patient leaflet) per vaccine brand.",
+      "url": "https://www.swissmedicinfo.ch",
+      "retrievedOn": "02.12.2026"
+    },
+    {
+      "id": "L03",
+      "title": "BAG – Schweizerischer Impfplan (web page)",
+      "publisher": "BAG",
+      "language": "DE/FR/IT",
+      "usage": "Landing page for the vaccination plan and updates.",
+      "url": "https://www.bag.admin.ch/de/schweizerischer-impfplan",
+      "retrievedOn": "02.12.2026"
+    },
+    {
+      "id": "L04",
+      "title": "BAG – Prophylaktische Impfungen (OKP)",
+      "publisher": "BAG",
+      "language": "DE/FR/IT",
+      "usage": "Landing page for reimbursement of vaccinations under KLV Art. 12a.",
+      "url": "https://www.bag.admin.ch/de/prophylaktische-impfungen",
+      "retrievedOn": "02.12.2026"
+    }
+  ]
+}

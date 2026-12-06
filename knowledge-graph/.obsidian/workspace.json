@@ -1,0 +1,240 @@
+{
+  "main": {
+    "id": "98e8565f3c436fe1",
+    "type": "split",
+    "children": [
+      {
+        "id": "026e0a19184534f5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f72e8fdb5b9583a8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Welcome.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Welcome"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7a164a8bd00740cf",
+    "type": "split",
+    "children": [
+      {
+        "id": "39f1408ef56b5796",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6ee87138ce1a2daf",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "4aa0b08e54c0e78f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "fa13d1bd5b6b32ae",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "aaa98624b74a3d06",
+    "type": "split",
+    "children": [
+      {
+        "id": "aae7f96da021fef0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ee3b6dc47babb49d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "89d39de8384ad0d7",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "1dcfedf2a55ce8ba",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "2d71a3da9f3ed5b8",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "70a058e40f1c688f",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "f72e8fdb5b9583a8",
+  "lastOpenFiles": [
+    "Welcome.md",
+    "Bases/Booklets & Test Cases.base",
+    "06 - Official Sources/External Links L01-L04 (Infovac, Swissmedicinfo, BAG).md",
+    "06 - Official Sources/Source P00 - GSK README & Pitch Presentation.md",
+    "06 - Official Sources/Source T01 - Frozen 26-Canton Table (02-12-2026).md",
+    "06 - Official Sources/Source D05 - BAG Bulletin 2026 RSV Recommendation.md",
+    "06 - Official Sources/Source D04 - pharmaSuisse Cantonal Overview 2026-11-11.md",
+    "06 - Official Sources/Source D03 - BAG Commentary KLV Amendments 2026-2027.md",
+    "06 - Official Sources/Source D02 - KLV Art 12a Reference Document 2027.md",
+    "06 - Official Sources/Source D01 - Swiss Vaccination Plan 2026 (BAG-EKIF).md",
+    "02 - Vaccines/Bonus Vaccines (MMR, Hep A-B, HPV, Travel).md",
+    "02 - Vaccines/RSV (Respiratory Syncytial Virus).md",
+    "02 - Vaccines/Meningococcal (ACWY & B).md",
+    "04 - Jury Traps & Edge Cases/Trap 09 - Wound Tetanus Carve-Out and UVG Priority.md",
+    "04 - Jury Traps & Edge Cases/Trap 08 - dT Age-at-Last-Shot Rule and Pure dT Stockout.md",
+    "04 - Jury Traps & Edge Cases/Trap 07 - Multi-Vaccine Organ Cutoffs and CKD Conflict.md",
+    "04 - Jury Traps & Edge Cases/Epistemic Provenance & Conflict Handling.md",
+    "04 - Jury Traps & Edge Cases/Booklet OCR & Visual Traps.md",
+    "04 - Jury Traps & Edge Cases/Cantonal Flip-One-Fact Traps.md",
+    "05 - Vaccination Booklets/Unseen Booklet B6 - Predictions & Hardening.md",
+    "05 - Vaccination Booklets/Booklet B5 - Léa Morand (VD, FR).md",
+    "05 - Vaccination Booklets/Booklet B4 - Daniel Furrer (VS, DE).md",
+    "Templates/Mentor Feedback Note Template.md",
+    "Templates/Unseen Booklet Capture Template.md",
+    "Templates/Unseen Jury Question Template.md",
+    "02 - Vaccines/Pneumococcal (PCV).md",
+    "02 - Vaccines/Diphtheria Tetanus Pertussis (dTpa Polio).md",
+    "Bases/26 Cantons Matrix.base",
+    "Bases/8 Mandatory Vaccines.base",
+    "Attachments/Booklets/B3_Zbinden_p1-2.jpg",
+    "Attachments/Booklets/B2_Rochat_p3-4.jpg",
+    "Attachments/Booklets/B1_Meier_p5-6.jpg",
+    "Attachments/Booklets/B1_Meier_p3-4.jpg",
+    "Attachments/Booklets/B1_Meier_p1-2.jpg",
+    "Canvases/02 - Booklets B1-B5 Visual Gallery.canvas",
+    "Canvases/01 - 3-Layer Swiss Decision Architecture.canvas",
+    "Canvases/00 - GSK Challenge Master Board.canvas",
+    "Bases/Official Sources Catalog.base",
+    "Bases/Jury Killer Traps.base",
+    "Attachments/PDFs/pharmaSuisse_Erlaubte_Impfungen_Apotheke_Kantone_2026-11-11.pdf",
+    "Attachments/PDFs/BAG_Schweizerischer_Impfplan_2026_DE.pdf",
+    "Attachments/PDFs/BAG_Kommentar_KLV_Aenderungen_2026-07-01_2027-01-01.pdf",
+    "Attachments/PDFs/BAG_KLV_Art12a_Referenzdokument_Impfungen_2027-01-01.pdf",
+    "Attachments/PDFs/BAG_Bulletin_2026_RSV_Impfempfehlung.pdf",
+    "Attachments/Booklets/B5_Morand_p3-4.jpg",
+    "Attachments/Booklets/B5_Morand_p1-2.jpg",
+    "Attachments/Booklets/B4_Furrer_p3-4.jpg",
+    "Attachments/Booklets/B4_Furrer_p1-2.jpg",
+    "Attachments/Booklets/B3_Zbinden_p5-6.jpg"
+  ]
+}

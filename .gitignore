@@ -1,0 +1,21 @@
+# Secrets & Local Environment Variables (NEVER COMMIT)
+.env
+.env.local
+.env*.local
+app/.env
+app/.env.local
+app/.env*.local
+
+# Dependencies & Build Outputs
+node_modules/
+app/node_modules/
+app/.next/
+app/out/
+app/coverage/
+*.tsbuildinfo
+
+# OS & Logs
+.DS_Store
+**/.DS_Store
+*.log
+npm-debug.log*

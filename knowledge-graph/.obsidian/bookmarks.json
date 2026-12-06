@@ -1,0 +1,196 @@
+{
+  "items": [
+    {
+      "type": "group",
+      "ctime": 1764882000000,
+      "title": "Start Here",
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1764882000001,
+          "path": "Welcome.md",
+          "title": "Welcome — GSK Command Center"
+        },
+        {
+          "type": "file",
+          "ctime": 1764882000002,
+          "path": "01 - Challenge & Strategy/GSK Challenge Brief & Context.md",
+          "title": "GSK Challenge Brief & Context"
+        },
+        {
+          "type": "file",
+          "ctime": 1764882000003,
+          "path": "01 - Challenge & Strategy/Six Non-Negotiable Guardrails & Legal Compliance.md",
+          "title": "Six Non-Negotiable Guardrails"
+        },
+        {
+          "type": "file",
+          "ctime": 1764882000004,
+          "path": "01 - Challenge & Strategy/Six Unfair Edges & Cut List.md",
+          "title": "Six Unfair Edges & Cut List"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "ctime": 1764882000010,
+      "title": "Visual Canvases",
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1764882000011,
+          "path": "Canvases/00 - GSK Challenge Master Board.canvas",
+          "title": "00 - GSK Challenge Master Board"
+        },
+        {
+          "type": "file",
+          "ctime": 1764882000012,
+          "path": "Canvases/01 - 3-Layer Swiss Decision Architecture.canvas",
+          "title": "01 - 3-Layer Swiss Decision Architecture"
+        },
+        {
+          "type": "file",
+          "ctime": 1764882000013,
+          "path": "Canvases/02 - Booklets B1-B5 Visual Gallery.canvas",
+          "title": "02 - Booklets B1-B5 Visual Gallery"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "ctime": 1764882000020,
+      "title": "Interactive Databases (Bases)",
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1764882000021,
+          "path": "Bases/8 Mandatory Vaccines.base",
+          "title": "8 Mandatory Vaccines Base"
+        },
+        {
+          "type": "file",
+          "ctime": 1764882000022,
+          "path": "Bases/26 Cantons Matrix.base",
+          "title": "26 Cantons Matrix Base"
+        },
+        {
+          "type": "file",
+          "ctime": 1764882000023,
+          "path": "Bases/Jury Killer Traps.base",
+          "title": "Jury Killer Traps Base"
+        },
+        {
+          "type": "file",
+          "ctime": 1764882000024,
+          "path": "Bases/Booklets & Test Cases.base",
+          "title": "Booklets & Test Cases Base"
+        },
+        {
+          "type": "file",
+          "ctime": 1764882000025,
+          "path": "Bases/Official Sources Catalog.base",
+          "title": "Official Sources Catalog Base"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "ctime": 1764882000030,
+      "title": "Live Jury Exam Prep",
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1764882000031,
+          "path": "01 - Challenge & Strategy/Live Unseen Jury Exam Playbook.md",
+          "title": "Live Unseen Jury Exam Playbook"
+        },
+        {
+          "type": "file",
+          "ctime": 1764882000032,
+          "path": "05 - Vaccination Booklets/Unseen Booklet B6 - Predictions & Hardening.md",
+          "title": "Unseen Booklet B6 Hardening"
+        },
+        {
+          "type": "file",
+          "ctime": 1764882000033,
+          "path": "04 - Jury Traps & Edge Cases/Cantonal Flip-One-Fact Traps.md",
+          "title": "Cantonal Flip-One-Fact Traps"
+        },
+        {
+          "type": "file",
+          "ctime": 1764882000034,
+          "path": "04 - Jury Traps & Edge Cases/Booklet OCR & Visual Traps.md",
+          "title": "Booklet OCR & Visual Traps"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "ctime": 1764882000040,
+      "title": "Critical Traps & High-Risk Cantons",
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1764882000041,
+          "path": "04 - Jury Traps & Edge Cases/Trap 01 - RSV Zero Autonomous OKP Paradox.md",
+          "title": "Trap 01 - RSV Zero Autonomous OKP"
+        },
+        {
+          "type": "file",
+          "ctime": 1764882000042,
+          "path": "04 - Jury Traps & Edge Cases/Trap 05 - Pneumococcal 16-17 OKP Gap and PCV21 SL Rule.md",
+          "title": "Trap 05 - Pneumococcal OKP Gap & PCV21"
+        },
+        {
+          "type": "file",
+          "ctime": 1764882000043,
+          "path": "03 - Cantons/Canton NE - Neuchâtel.md",
+          "title": "Canton NE - Neuchâtel (Triple Conflict)"
+        },
+        {
+          "type": "file",
+          "ctime": 1764882000044,
+          "path": "03 - Cantons/Canton GL - Glarus.md",
+          "title": "Canton GL - Glarus (Most Restrictive)"
+        },
+        {
+          "type": "file",
+          "ctime": 1764882000045,
+          "path": "03 - Cantons/Canton TI - Ticino.md",
+          "title": "Canton TI - Ticino (Only Non-FSME-Risk)"
+        },
+        {
+          "type": "file",
+          "ctime": 1764882000046,
+          "path": "03 - Cantons/Canton GR - Graubünden.md",
+          "title": "Canton GR - Graubünden (HZ Immunocompetent)"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "ctime": 1764882000050,
+      "title": "Engineering Blueprint",
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1764882000051,
+          "path": "07 - Architecture & Build Plan/Deterministic Kleene-K3 Rule Engine Spec.md",
+          "title": "Kleene-K3 Rule Engine Spec"
+        },
+        {
+          "type": "file",
+          "ctime": 1764882000052,
+          "path": "07 - Architecture & Build Plan/Vision AI Validation Sandwich Pipeline (Dec 2026).md",
+          "title": "Vision AI Validation Sandwich (Dec 2026)"
+        },
+        {
+          "type": "file",
+          "ctime": 1764882000053,
+          "path": "07 - Architecture & Build Plan/Step-by-Step Build Roadmap & Verification Checklist.md",
+          "title": "Build Roadmap & Verification Checklist"
+        }
+      ]
+    }
+  ]
+}

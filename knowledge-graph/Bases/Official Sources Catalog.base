@@ -1,0 +1,34 @@
+filters:
+  and:
+    - 'type == "source"'
+
+properties:
+  source_id:
+    displayName: "ID"
+  publisher:
+    displayName: "Publisher"
+  doc_type:
+    displayName: "Document Type"
+  language:
+    displayName: "Lang"
+  version_date:
+    displayName: "Version / Date"
+  retrieved_on:
+    displayName: "Frozen On"
+  authority_rank:
+    displayName: "Authority Rank"
+  source_url:
+    displayName: "Official URL"
+
+views:
+  - type: table
+    name: "All Official Frozen Sources"
+    order:
+      - source_id
+      - file.name
+      - authority_rank
+      - publisher
+      - version_date
+      - language
+      - retrieved_on
+      - source_url

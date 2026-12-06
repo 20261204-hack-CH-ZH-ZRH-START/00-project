@@ -1,0 +1,111 @@
+filters:
+  and:
+    - type == "canton"
+properties:
+  canton_code:
+    displayName: Code
+  canton_name:
+    displayName: Canton
+  allowed_count:
+    displayName: Allowed (/8)
+  followup_count:
+    displayName: Follow-up (F)
+  not_allowed_count:
+    displayName: Doctor Only
+  influenza:
+    displayName: Flu
+  covid19:
+    displayName: COVID-19
+  fsme:
+    displayName: FSME
+  herpes_zoster:
+    displayName: Shingles
+  dtpa:
+    displayName: dTpa (±IPV)
+  pneumococcal:
+    displayName: Pneumo
+  meningococcal:
+    displayName: Meningo
+  rsv:
+    displayName: RSV
+  allows_polio_ipv:
+    displayName: Polio (IPV)
+  fsme_risk_canton:
+    displayName: FSME Risk
+  pregnancy_policy:
+    displayName: Pregnancy Policy
+  immunodeficiency_excluded:
+    displayName: ID Excl.
+  autoimmune_excluded:
+    displayName: Autoimmune Excl.
+  live_vaccines_excluded:
+    displayName: Live Excl.
+  off_label_excluded:
+    displayName: Off-Label Excl.
+  min_age_note:
+    displayName: Min. Age
+  has_pharmasuisse_conflict:
+    displayName: pS Conflict
+  provenance_status:
+    displayName: Provenance
+  source_date:
+    displayName: Source Date
+views:
+  - type: table
+    name: All 26 Cantons (8 Vaccines)
+    order:
+      - file.name
+      - allowed_count
+      - followup_count
+      - not_allowed_count
+      - herpes_zoster
+      - dtpa
+      - pneumococcal
+      - meningococcal
+      - rsv
+      - allows_polio_ipv
+      - min_age_note
+      - provenance_status
+  - type: table
+    name: Restricted & Follow-Up Cantons
+    filters:
+      or:
+        - allowed_count < 8
+        - followup_count > 0
+        - allows_polio_ipv == false
+        - has_pharmasuisse_conflict == true
+    order:
+      - file.name
+      - allowed_count
+      - followup_count
+      - herpes_zoster
+      - dtpa
+      - allows_polio_ipv
+      - pneumococcal
+      - meningococcal
+      - rsv
+      - min_age_note
+  - type: table
+    name: Conflicts & Epistemic Caveats
+    filters:
+      or:
+        - has_pharmasuisse_conflict == true
+        - file.hasTag("provenance/pharmasuisse-only")
+        - file.hasTag("provenance/older-text")
+    order:
+      - file.name
+      - has_pharmasuisse_conflict
+      - provenance_status
+      - source_date
+      - min_age_note
+      - pregnancy_policy
+  - type: table
+    name: Pregnancy & Clinical Exclusions
+    order:
+      - file.name
+      - pregnancy_policy
+      - immunodeficiency_excluded
+      - autoimmune_excluded
+      - live_vaccines_excluded
+      - off_label_excluded
+      - fsme_risk_canton

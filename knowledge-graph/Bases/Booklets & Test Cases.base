@@ -1,0 +1,47 @@
+filters:
+  and:
+    - type == "booklet"
+properties:
+  booklet_id:
+    displayName: ID
+  patient_name:
+    displayName: Patient (Fictional)
+  age_on_2026_12_05:
+    displayName: Age (05.12.26)
+  canton:
+    displayName: Canton
+  language:
+    displayName: Lang
+  allergies:
+    displayName: Allergies
+  total_entries:
+    displayName: Entries
+  key_due_vaccines:
+    displayName: Due / Action Needed
+  key_traps:
+    displayName: Planted Traps
+  doctor_referral_triggered:
+    displayName: Doctor Referral?
+views:
+  - type: table
+    name: Booklets B1-B5 + B6 Ground Truth
+    order:
+      - booklet_id
+      - file.name
+      - age_on_2026_12_05
+      - canton
+      - language
+      - doctor_referral_triggered
+      - key_due_vaccines
+      - key_traps
+  - type: cards
+    name: Booklets Visual Cards
+    image: note.cover_image
+    order:
+      - booklet_id
+      - file.name
+      - canton
+      - language
+      - age_on_2026_12_05
+      - key_due_vaccines
+      - key_traps

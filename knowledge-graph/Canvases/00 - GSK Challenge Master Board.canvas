@@ -1,0 +1,244 @@
+{
+  "nodes": [
+    {
+      "id": "grp-context",
+      "type": "group",
+      "x": -960,
+      "y": -540,
+      "width": 620,
+      "height": 760,
+      "color": "6",
+      "label": "1. GSK Challenge & 2027 Reform"
+    },
+    {
+      "id": "grp-scope",
+      "type": "group",
+      "x": -260,
+      "y": -540,
+      "width": 700,
+      "height": 760,
+      "color": "5",
+      "label": "2. Mandatory Scope (3 Parts × 8 Vaccines × 26 Cantons)"
+    },
+    {
+      "id": "grp-edges",
+      "type": "group",
+      "x": 520,
+      "y": -540,
+      "width": 680,
+      "height": 760,
+      "color": "2",
+      "label": "3. Our 6 Unfair #1 Edges & Live Jury Exam"
+    },
+    {
+      "id": "grp-traps",
+      "type": "group",
+      "x": -260,
+      "y": 300,
+      "width": 1460,
+      "height": 340,
+      "color": "1",
+      "label": "4. Critical Traps That Break 90% of Other Teams"
+    },
+    {
+      "id": "n-brief",
+      "type": "file",
+      "file": "01 - Challenge & Strategy/GSK Challenge Brief & Context.md",
+      "x": -920,
+      "y": -480,
+      "width": 540,
+      "height": 220,
+      "color": "6"
+    },
+    {
+      "id": "n-rubric",
+      "type": "file",
+      "file": "01 - Challenge & Strategy/Judging Rubric & Scoring Strategy.md",
+      "x": -920,
+      "y": -220,
+      "width": 540,
+      "height": 200,
+      "color": "6"
+    },
+    {
+      "id": "n-guardrails",
+      "type": "file",
+      "file": "01 - Challenge & Strategy/Six Non-Negotiable Guardrails & Legal Compliance.md",
+      "x": -920,
+      "y": 10,
+      "width": 540,
+      "height": 180,
+      "color": "1"
+    },
+    {
+      "id": "n-parts",
+      "type": "text",
+      "x": -220,
+      "y": -480,
+      "width": 620,
+      "height": 190,
+      "color": "5",
+      "text": "## 3 Required Parts (<30s Counter Target)\n1. **Counter Assistant (Core):** Fast cited answer — due? OKP covered? allowed in canton? doctor needed?\n2. **Patient Explainer (Part A):** Plain-language, brand-neutral summary + cost clarity + QR `.ics` + GP slip\n3. **Booklet Reader (Part B):** Scan handwritten booklets (`05.12.2026` reference), confirm unclear lines, **Show Calculation**"
+    },
+    {
+      "id": "n-vaccines",
+      "type": "file",
+      "file": "00 - Indexes/Vaccines Index.md",
+      "x": -220,
+      "y": -250,
+      "width": 300,
+      "height": 220,
+      "color": "5"
+    },
+    {
+      "id": "n-cantons",
+      "type": "file",
+      "file": "00 - Indexes/Cantons Index.md",
+      "x": 100,
+      "y": -250,
+      "width": 300,
+      "height": 220,
+      "color": "4"
+    },
+    {
+      "id": "n-federal",
+      "type": "file",
+      "file": "01 - Challenge & Strategy/Federal 2027 OKP Reform & Art 4a Exceptions.md",
+      "x": -220,
+      "y": 0,
+      "width": 620,
+      "height": 190,
+      "color": "4"
+    },
+    {
+      "id": "n-edges",
+      "type": "file",
+      "file": "01 - Challenge & Strategy/Six Unfair Edges & Cut List.md",
+      "x": 560,
+      "y": -480,
+      "width": 600,
+      "height": 260,
+      "color": "2"
+    },
+    {
+      "id": "n-exam",
+      "type": "file",
+      "file": "01 - Challenge & Strategy/Live Unseen Jury Exam Playbook.md",
+      "x": 560,
+      "y": -190,
+      "width": 600,
+      "height": 200,
+      "color": "3"
+    },
+    {
+      "id": "n-roadmap",
+      "type": "file",
+      "file": "07 - Architecture & Build Plan/Step-by-Step Build Roadmap & Verification Checklist.md",
+      "x": 560,
+      "y": 30,
+      "width": 600,
+      "height": 160,
+      "color": "4"
+    },
+    {
+      "id": "n-trap-rsv",
+      "type": "file",
+      "file": "04 - Jury Traps & Edge Cases/Trap 01 - RSV Zero Autonomous OKP Paradox.md",
+      "x": -220,
+      "y": 360,
+      "width": 330,
+      "height": 240,
+      "color": "1"
+    },
+    {
+      "id": "n-trap-pneu",
+      "type": "file",
+      "file": "04 - Jury Traps & Edge Cases/Trap 05 - Pneumococcal 16-17 OKP Gap and PCV21 SL Rule.md",
+      "x": 130,
+      "y": 360,
+      "width": 330,
+      "height": 240,
+      "color": "1"
+    },
+    {
+      "id": "n-trap-canton",
+      "type": "file",
+      "file": "04 - Jury Traps & Edge Cases/Cantonal Flip-One-Fact Traps.md",
+      "x": 480,
+      "y": 360,
+      "width": 330,
+      "height": 240,
+      "color": "1"
+    },
+    {
+      "id": "n-trap-ocr",
+      "type": "file",
+      "file": "04 - Jury Traps & Edge Cases/Booklet OCR & Visual Traps.md",
+      "x": 830,
+      "y": 360,
+      "width": 330,
+      "height": 240,
+      "color": "1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "fromNode": "n-brief",
+      "fromSide": "right",
+      "toNode": "n-parts",
+      "toSide": "left",
+      "label": "Defines scope"
+    },
+    {
+      "id": "e2",
+      "fromNode": "n-rubric",
+      "fromSide": "right",
+      "toNode": "n-edges",
+      "toSide": "left",
+      "color": "2",
+      "label": "70% Accuracy + Safety"
+    },
+    {
+      "id": "e3",
+      "fromNode": "n-parts",
+      "fromSide": "right",
+      "toNode": "n-edges",
+      "toSide": "left",
+      "label": "Differentiated by"
+    },
+    {
+      "id": "e4",
+      "fromNode": "n-edges",
+      "fromSide": "bottom",
+      "toNode": "n-exam",
+      "toSide": "top",
+      "color": "3",
+      "label": "Built for live unseen test"
+    },
+    {
+      "id": "e5",
+      "fromNode": "n-vaccines",
+      "fromSide": "bottom",
+      "toNode": "n-trap-rsv",
+      "toSide": "top",
+      "color": "1"
+    },
+    {
+      "id": "e6",
+      "fromNode": "n-cantons",
+      "fromSide": "bottom",
+      "toNode": "n-trap-canton",
+      "toSide": "top",
+      "color": "1"
+    },
+    {
+      "id": "e7",
+      "fromNode": "n-exam",
+      "fromSide": "bottom",
+      "toNode": "n-roadmap",
+      "toSide": "top",
+      "color": "4"
+    }
+  ]
+}
